@@ -1,0 +1,4 @@
+fans-home-advantage explainer film. Style: Data Storytelling from the Lemo-Opuscar style library (MIT licence), drawn in code.
+DATA: see the project README; every number on screen comes from ../results.json.
+FONTS (SIL Open Font License 1.1): Newsreader (Production Type), Caveat (Impallari Type), IBM Plex Mono (IBM).
+MUSIC & SOUND: original, synthesized in numpy (sonification of the data, pencil/paper foley). No samples, no voice.
