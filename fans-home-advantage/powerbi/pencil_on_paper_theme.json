@@ -1,0 +1,31 @@
+{
+ "name": "Pencil on Paper",
+ "dataColors": [
+  "#2F5D8A",
+  "#D9774A",
+  "#8C877F",
+  "#A8283A",
+  "#00A888",
+  "#6A4CE2"
+ ],
+ "background": "#F6F3EC",
+ "foreground": "#2B2723",
+ "tableAccent": "#2F5D8A",
+ "textClasses": {
+  "title": {
+   "fontFace": "Segoe UI Semibold",
+   "color": "#2B2723",
+   "fontSize": 14
+  },
+  "label": {
+   "fontFace": "Segoe UI",
+   "color": "#6E665C",
+   "fontSize": 10
+  },
+  "callout": {
+   "fontFace": "Segoe UI Light",
+   "color": "#2B2723",
+   "fontSize": 28
+  }
+ }
+}
